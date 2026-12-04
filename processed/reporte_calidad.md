@@ -1,6 +1,6 @@
 # Reporte de calidad de datos — Inventario de medicamentos CSS
 
-_Generado automáticamente por `pipeline/quality.py` el 2026-11-24._
+_Generado automáticamente por `pipeline/quality.py` el 2026-12-04._
 
 ## Resumen
 
@@ -16,7 +16,7 @@ _Generado automáticamente por `pipeline/quality.py` el 2026-11-24._
 | Filas con precio imputado (ene–jul 2021) | 10.67 % |
 | Unicidad (sin duplicados medicamento-mes-centro) | 100.0 % |
 | Renglones-mes atípicos | 111 (0.303 %) |
-| Registros openFDA | 1,581 |
+| Registros openFDA | 1,599 |
 | Documentos de texto con contenido útil | 15 de 21 |
 
 ## Exactitud: validación cruzada

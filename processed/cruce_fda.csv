@@ -42,7 +42,7 @@
 101011401,ESTROGENOS CONJUGADOS NATURALES DE ORIGEN EQUINO,conjugated estrogens,0,0,False,,
 101012201,FENOBARBITAL,phenobarbital,0,0,False,,
 101012301,FENOBARBITAL,phenobarbital,0,0,False,,
-101012901,METRONIDAZOL,metronidazole,4,4,True,Discontinuation of the manufacture of the drug; Other,2026-11-18
+101012901,METRONIDAZOL,metronidazole,4,4,True,Discontinuation of the manufacture of the drug; Other,2026-12-03
 101013101,FOLICO ACIDO,folic acid,0,0,False,,
 101013701,NITROFURANTOINA,nitrofurantoin,1,0,False,,2026-04-10
 101015901,AZATIOPRINA,azathioprine,0,0,False,,
@@ -53,16 +53,16 @@
 101018501,MELFALANO,melphalan,1,0,False,,2026-09-16
 101020401,GLICERIL TRINITRATO,nitroglycerin,1,0,False,,2026-04-14
 101021901,PIRIMETAMINA,pyrimethamine,0,0,False,,
-101022301,METOTREXATE,methotrexate,15,15,True,Demand increase for the drug; Other,2026-11-18
+101022301,METOTREXATE,methotrexate,15,15,True,Demand increase for the drug; Other,2026-12-01
 101023201,HIDROXICLOROQUINA SULFATO,hydroxychloroquine sulfate,1,0,False,,2026-01-05
 101024201,PREDNISONA O PREDNISOLONA,prednisone,0,0,False,,
 101024501,TAMOXIFENO CITRATO,tamoxifen citrate,0,0,False,,
-101027201,METILFENIDATO,methylphenidate,38,38,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-11-19
+101027201,METILFENIDATO,methylphenidate,38,38,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-12-02
 101027701,CARBAMAZEPINA,carbamazepine,3,0,False,,2025-12-19
 101028501,LEVOMEPROMAZINA,methotrimeprazine,0,0,False,,
 101029601,SULFADIAZINA,sulfadiazine,0,0,False,,
 101030201,TIAMAZOL,methimazole,0,0,False,,
-101030701,HIDROCLOROTIAZIDA,hydrochlorothiazide,6,6,True,Discontinuation of the manufacture of the drug,2026-11-16
+101030701,HIDROCLOROTIAZIDA,hydrochlorothiazide,6,6,True,Discontinuation of the manufacture of the drug,2026-12-01
 101031601,IMIPRAMINA,imipramine,0,0,False,,
 101032001,FLUOXETINA,fluoxetine,0,0,False,,
 101032901,AMITRIPTILINA,amitriptyline,0,0,False,,
@@ -77,21 +77,21 @@
 101037901,TRAMADOL CLORHIDRATO,tramadol hydrochloride,0,0,False,,
 101038201,ACETIL SALICILICO ACIDO,aspirin,1,0,False,,2026-07-23
 101038801,TRIMETROPIN,trimethoprim,0,0,False,,
-101042601,CICLOSPORINA,cyclosporine,0,0,False,,
-101042701,CICLOSPORINA,cyclosporine,0,0,False,,
+101042601,CICLOSPORINA,cyclosporine,2,0,False,,2026-12-01
+101042701,CICLOSPORINA,cyclosporine,2,0,False,,2026-12-01
 101042801,CLORAMBUCIL,chlorambucil,0,0,False,,
 101042901,BUSULFANO,busulfan,0,0,False,,
 101043001,MERCAPTOPURINA,mercaptopurine,0,0,False,,
-101043101,LORAZEPAM,lorazepam,11,11,True,Demand increase for the drug; Other,2026-11-18
+101043101,LORAZEPAM,lorazepam,11,11,True,Demand increase for the drug; Other,2026-11-30
 101043501,DIAZEPAM,diazepam,0,0,False,,
 101044101,MEDROXIPROGESTERONA,medroxyprogesterone,3,0,False,,2026-11-19
-101047001,RIFAMPICINA,rifampin,14,13,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-11-18
+101047001,RIFAMPICINA,rifampin,14,13,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-12-01
 101048601,MULTIVITAMINAS Y MINERALES,multivitamins and minerals,0,0,False,,
-101051101,FUROSEMIDA,furosemide,33,30,True,Delay in shipping of the drug; Demand increase for the drug; Discontinuation of the manufacture of the drug; Other; Requirements related to complying with good manufacturing practices,2026-11-19
+101051101,FUROSEMIDA,furosemide,33,30,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other; Requirements related to complying with good manufacturing practices,2026-12-03
 101052301,AMITRIPTILINA,amitriptyline,0,0,False,,
-101053901,PROPRANOLOL CLORHIDRATO,propranolol hydrochloride,6,2,True,Delay in shipping of the drug; Shortage of an active ingredient,2026-11-13
-101054001,PROPRANOLOL CLORHIDRATO,propranolol hydrochloride,6,2,True,Delay in shipping of the drug; Shortage of an active ingredient,2026-11-13
-101058301,WARFARINA SODICA,warfarin sodium,0,0,False,,
+101053901,PROPRANOLOL CLORHIDRATO,propranolol hydrochloride,6,2,True,Shortage of an active ingredient,2026-11-18
+101054001,PROPRANOLOL CLORHIDRATO,propranolol hydrochloride,6,2,True,Shortage of an active ingredient,2026-11-18
+101058301,WARFARINA SODICA,warfarin sodium,25,0,False,,2026-12-03
 101059201,SULFASALAZINA,sulfasalazine,0,0,False,,
 101059301,ISONIAZIDA,isoniazid,0,0,False,,
 101059401,OMEPRAZOL,omeprazole,0,0,False,,
@@ -113,19 +113,19 @@
 101068201,IBUPROFENO,ibuprofen,0,0,False,,
 101068401,ESPIRAMICINA,spiramycin,0,0,False,,
 101068701,LOPERAMIDA CLORHIDRATO,loperamide hydrochloride,0,0,False,,
-101068801,RIFAMPICINA,rifampin,14,13,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-11-18
+101068801,RIFAMPICINA,rifampin,14,13,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-12-01
 101070101,SULPIRIDA,sulpiride,0,0,False,,
 101070201,SULPIRIDA,sulpiride,0,0,False,,
 101070401,HALOPERIDOL,haloperidol,2,0,False,,2026-01-09
 101070501,CLINDAMICINA CLORHIDRATO,clindamycin hydrochloride,3,0,False,,2026-02-25
 101070901,AMANTADINA,amantadine,0,0,False,,
-101071301,VERAPAMILO CLORHIDRATO,verapamil hydrochloride,1,0,False,,2025-11-21
+101071301,VERAPAMILO CLORHIDRATO,verapamil hydrochloride,0,0,False,,
 101071701,HIDROXICARBAMIDA,hydroxyurea,0,0,False,,
 101071801,FLUDROCORTISONA ACETATO,fludrocortisone acetate,0,0,False,,
 101072401,PIRAZINAMIDA,pyrazinamide,0,0,False,,
 101072701,GLICLAZIDA,gliclazide,0,0,False,,
 101073401,PREDNISONA,prednisone,0,0,False,,
-101073501,VERAPAMILO CLORHIDRATO,verapamil hydrochloride,1,0,False,,2025-11-21
+101073501,VERAPAMILO CLORHIDRATO,verapamil hydrochloride,0,0,False,,
 101073801,VALPROATO DE MAGNESIO,magnesium valproate,0,0,False,,
 101074101,DANAZOL,danazol,0,0,False,,
 101074201,CAPTOPRIL,captopril,0,0,False,,
@@ -145,7 +145,7 @@
 101083401,AZITROMICINA,azithromycin,3,0,False,,2026-04-09
 101083601,LEVOFLOXACINA,levofloxacin,0,0,False,,
 101083801,LEFLUNOMIDA,leflunomide,5,0,False,,2026-06-08
-101084001,MORFINA SULFATO,morphine sulfate,30,24,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-11-18
+101084001,MORFINA SULFATO,morphine sulfate,30,24,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-11-30
 101085001,MONTELUKAST,montelukast,0,0,False,,
 101085101,MONTELUKAST,montelukast,0,0,False,,
 101085201,ACICLOVIR,acyclovir,0,0,False,,
@@ -156,13 +156,13 @@
 101086601,AMLODIPINA,amlodipine,0,0,False,,
 101087001,DILTIAZEM,diltiazem,1,0,False,,2026-01-05
 101087201,DILTIAZEM,diltiazem,1,0,False,,2026-01-05
-101087401,MICOFENOLATO MOFETILO,mycophenolate mofetil,0,0,False,,
+101087401,MICOFENOLATO MOFETILO,mycophenolate mofetil,1,0,False,,2026-11-24
 101090101,LAMIVUDINA,lamivudine,3,0,False,,2026-11-16
 101090501,ITRACONAZOL,itraconazole,3,0,False,,2026-02-27
 101090801,RITONAVIR,ritonavir,7,0,False,,2026-07-24
 101091001,INDAPAMIDA,indapamide,0,0,False,,
 101091101,DEXAMETASONA,dexamethasone,19,19,True,Demand increase for the drug,2026-11-19
-101091201,RIFAMPICINA,rifampin,14,13,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-11-18
+101091201,RIFAMPICINA,rifampin,14,13,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-12-01
 101091401,OLANZAPINA,olanzapine,0,0,False,,
 101091601,IMATINIB MESILATO,imatinib mesylate,0,0,False,,
 101091701,LOPINAVIR,lopinavir,5,0,False,,2026-07-24
@@ -239,7 +239,7 @@
 102000701,USTEKINUMAB,ustekinumab,0,0,False,,
 102000702,METOCLOPRAMIDA,metoclopramide,0,0,False,,
 102000801,DUPILUMAB,dupilumab,0,0,False,,
-102000901,AGUA ESTERIL,sterile water,22,22,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-11-18
+102000901,AGUA ESTERIL,sterile water,22,22,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-12-03
 102001001,CARBOXIMALTOSA DE HIERRO SOLUCION,ferric carboxymaltose,0,0,False,,
 102001201,TENECTEPLASA,tenecteplase,0,0,False,,
 102001301,REMIFENTANILO,remifentanil,9,9,True,Delay in shipping of the drug; Demand increase for the drug,2026-11-18
@@ -253,13 +253,13 @@
 102003801,CLORFENIRAMINA MALEATO,chlorpheniramine maleate,0,0,False,,
 102004401,DEXAMETASONA FOSFATO SODICO,dexamethasone sodium phosphate,19,19,True,Demand increase for the drug,2026-11-19
 102004402,DEXAMETASONA FOSFATO SODICO,dexamethasone sodium phosphate,19,19,True,Demand increase for the drug,2026-11-19
-102004601,DEXTROSA EN AGUA,dextrose,87,59,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-11-18
-102004701,DEXTROSA EN AGUA,dextrose,87,59,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-11-18
-102004801,DEXTROSA EN AGUA,dextrose,87,59,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-11-18
-102004901,DEXTROSA EN AGUA,dextrose,87,59,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-11-18
-102005001,DEXTROSA EN AGUA,dextrose,87,59,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-11-18
-102005301,DEXTROSA,dextrose,87,59,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-11-18
-102005302,DEXTROSA AL,dextrose,87,59,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-11-18
+102004601,DEXTROSA EN AGUA,dextrose,87,59,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-12-03
+102004701,DEXTROSA EN AGUA,dextrose,87,59,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-12-03
+102004801,DEXTROSA EN AGUA,dextrose,87,59,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-12-03
+102004901,DEXTROSA EN AGUA,dextrose,87,59,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-12-03
+102005001,DEXTROSA EN AGUA,dextrose,87,59,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-12-03
+102005301,DEXTROSA,dextrose,87,59,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-12-03
+102005302,DEXTROSA AL,dextrose,87,59,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-12-03
 102005901,EFEDRINA SULFATO,ephedrine sulfate,0,0,False,,
 102006701,ESTREPTOMICINA SULFATO,streptomycin sulfate,0,0,False,,
 102007401,NALOXONA,naloxone,0,0,False,,
@@ -270,11 +270,11 @@
 102009501,MULTIVITAMINAS,multivitamins,0,0,False,,
 102010701,RINGER LACTATO,ringer's lactate,0,0,False,,
 102011701,MAGNESIO SULFATO,magnesium sulfate,0,0,False,,
-102011801,PETIDINA,meperidine,6,6,True,,2026-11-09
+102011801,PETIDINA,meperidine,6,6,True,,2026-11-30
 102012401,METILERGONOVINA,methylergonovine,0,0,False,,
 102013301,PAPAVERINA,papaverine,0,0,False,,
 102013401,NOREPINEFRINA BITARTRATO,norepinephrine bitartrate,0,0,False,,
-102013601,BENCILPENICILINA BENZATINICA,penicillin g benzathine,4,4,True,Other,2026-11-06
+102013601,BENCILPENICILINA BENZATINICA,penicillin g benzathine,4,4,True,Other,2026-12-02
 102013801,OLIGOELEMENTOS O ELEMENTOS TRAZAS PARA PEDIATRIA CON ZINC,trace elements,0,0,False,,
 102013901,ATRACURIO BESILATO,atracurium besylate,0,0,False,,
 102014001,BENCILPENICILINA SODICA,penicillin g sodium,0,0,False,,
@@ -282,13 +282,13 @@
 102014301,TIOPENTAL SODICO,thiopental sodium,0,0,False,,
 102014501,VASOPRESINA ACUOSA,vasopressin,0,0,False,,
 102014701,RANITIDINA HCL,ranitidine hydrochloride,0,0,False,,
-102014901,POTASIO CLORURO,potassium chloride,6,0,False,,2026-08-31
+102014901,POTASIO CLORURO,potassium chloride,2,0,False,,2026-08-31
 102016401,NEOSTIGMINA METILSULFATO,neostigmine methylsulfate,1,0,False,,2026-01-12
 102017101,METILPREDNISOLONA ACETATO O TRIAMCINOLONA ACETONIDO O DIACETATO:,methylprednisolone acetate or triamcinolone acetonide or diacetate,0,0,False,,
-102017401,SODIO CLORURO,sodium chloride,30,0,False,,2026-09-10
-102017602,SODIO CLORURO,sodium chloride,30,0,False,,2026-09-10
-102018101,SODIO BICARBONATO,sodium bicarbonate,11,11,True,Demand increase for the drug; Other,2026-11-18
-102019001,SODIO CLORURO,sodium chloride,30,0,False,,2026-09-10
+102017401,SODIO CLORURO,sodium chloride,27,0,False,,2026-09-10
+102017602,SODIO CLORURO,sodium chloride,27,0,False,,2026-09-10
+102018101,SODIO BICARBONATO,sodium bicarbonate,11,11,True,Demand increase for the drug; Other,2026-12-03
+102019001,SODIO CLORURO,sodium chloride,27,0,False,,2026-09-10
 102019101,HIDROCORTISONA SUCCINATO SODICO,hydrocortisone sodium succinate,0,0,False,,
 102020101,OXITOCINA SINTETICA,oxytocin,0,0,False,,
 102020401,TESTOSTERONA CIPIONATO O ENANTATO O PROPIONATO,testosterone,0,0,False,,
@@ -297,13 +297,13 @@
 102023901,BIPERIDENO LACTATO,biperiden lactate,0,0,False,,
 102025001,VINBLASTINA SULFATO,vinblastine sulfate,0,0,False,,
 102026001,CITARABINA,cytarabine,0,0,False,,
-102026801,LIGNOCAINA,lidocaine,87,87,True,Demand increase for the drug; Other,2026-11-19
+102026801,LIGNOCAINA,lidocaine,87,87,True,Demand increase for the drug; Other,2026-12-03
 102027801,MEDROXIPROGESTERONA,medroxyprogesterone,3,0,False,,2026-11-19
 102030001,FLUOROURACILO,fluorouracil,0,0,False,,
-102030701,FENTANILO,fentanyl,20,20,True,Demand increase for the drug; Other,2026-11-18
-102030702,FENTANILO,fentanyl,20,20,True,Demand increase for the drug; Other,2026-11-18
-102031702,FUROSEMIDA,furosemide,33,30,True,Delay in shipping of the drug; Demand increase for the drug; Discontinuation of the manufacture of the drug; Other; Requirements related to complying with good manufacturing practices,2026-11-19
-102032401,ATROPINA SULFATO,atropine sulfate,17,17,True,Discontinuation of the manufacture of the drug; Other; Requirements related to complying with good manufacturing practices,2026-11-18
+102030701,FENTANILO,fentanyl,20,20,True,Demand increase for the drug; Other,2026-11-30
+102030702,FENTANILO,fentanyl,20,20,True,Demand increase for the drug; Other,2026-11-30
+102031702,FUROSEMIDA,furosemide,33,30,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other; Requirements related to complying with good manufacturing practices,2026-12-03
+102032401,ATROPINA SULFATO,atropine sulfate,17,17,True,Discontinuation of the manufacture of the drug; Other; Requirements related to complying with good manufacturing practices,2026-12-01
 102033301,GENTAMICINA SULFATO,gentamicin sulfate,0,0,False,,
 102037201,KETAMINA,ketamine,0,0,False,,
 102037401,CICLOFOSFAMIDA,cyclophosphamide,0,0,False,,
@@ -314,12 +314,12 @@
 102041901,OXACILINA SODICA,oxacillin sodium,0,0,False,,
 102042601,DACARBAZINA CITRATO,dacarbazine citrate,0,0,False,,
 102043901,AMIKACINA SULFATO,amikacin sulfate,0,0,False,,
-102044201,BUPIVACAINA CLORHIDRATO,bupivacaine hydrochloride,88,83,True,Delay in shipping of the drug; Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-11-19
+102044201,BUPIVACAINA CLORHIDRATO,bupivacaine hydrochloride,88,83,True,Delay in shipping of the drug; Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-11-30
 102044501,DICLOFENACO SODICO,diclofenac sodium,6,0,False,,2026-08-13
 102044701,PRASTERONA ENANTATO,prasterone enanthate,0,0,False,,
 102045001,AMINOACIDOS CRISTALINOS AL,crystalline amino acids,0,0,False,,
-102045101,DOPAMINA CLORHIDRATO,dopamine hydrochloride,11,11,True,Demand increase for the drug; Other,2026-11-18
-102045401,VERAPAMILO CLORHIDRATO,verapamil hydrochloride,1,0,False,,2025-11-21
+102045101,DOPAMINA CLORHIDRATO,dopamine hydrochloride,11,11,True,Demand increase for the drug; Other,2026-12-03
+102045401,VERAPAMILO CLORHIDRATO,verapamil hydrochloride,0,0,False,,
 102045801,MITOMICINA,mitomycin,0,0,False,,
 102045901,CARMUSTINA,carmustine,0,0,False,,
 102046401,FENOBARBITAL,phenobarbital,0,0,False,,
@@ -328,16 +328,16 @@
 102048101,AMINOFILINA,aminophylline,0,0,False,,
 102048201,ADRENALINA CLORURO,epinephrine hydrochloride,0,0,False,,
 102048301,ISOPROTERENOL,isoproterenol,0,0,False,,
-102048601,PROPRANOLOL CLORHIDRATO,propranolol hydrochloride,6,2,True,Delay in shipping of the drug; Shortage of an active ingredient,2026-11-13
+102048601,PROPRANOLOL CLORHIDRATO,propranolol hydrochloride,6,2,True,Shortage of an active ingredient,2026-11-18
 102048801,ACETILCOLINA CLORURO,acetylcholine chloride,0,0,False,,
 102049301,DIGOXINA,digoxin,0,0,False,,
 102051901,ALBUMINA HUMANA POBRE EN SODIO,albumin human,0,0,False,,
 102052401,DIMENHIDRINATO,dimenhydrinate,0,0,False,,
 102052601,FITOMENADIONA,phytonadione,0,0,False,,
 102053001,AMINOCAPROICO ACIDO,aminocaproic acid,0,0,False,,
-102053201,HEPARINA SODICA,heparin sodium,8,8,True,Demand increase for the drug; Other,2026-11-18
+102053201,HEPARINA SODICA,heparin sodium,8,8,True,Demand increase for the drug; Other,2026-12-03
 102053501,PROTAMINA CLORHIDRATO O SULFATO,protamine sulfate,0,0,False,,
-102053901,METOTREXATE,methotrexate,15,15,True,Demand increase for the drug; Other,2026-11-18
+102053901,METOTREXATE,methotrexate,15,15,True,Demand increase for the drug; Other,2026-12-01
 102054201,VACUNA ANTI-SARAMPION VIVA ATENUADA,measles virus vaccine live,0,0,False,,
 102054301,VINCRISTINA SULFATO,vincristine sulfate,0,0,False,,
 102055201,TRIPLE VACUNA DPT,"diphtheria, tetanus, and pertussis vaccine",0,0,False,,
@@ -348,15 +348,15 @@
 102059401,DIAZEPAM,diazepam,0,0,False,,
 102059601,SUXAMETONIO,succinylcholine,1,0,False,,2026-07-23
 102060101,CISPLATINO,cisplatin,0,0,False,,
-102060301,CLINDAMICINA FOSFATO,clindamycin phosphate,23,17,True,Discontinuation of the manufacture of the drug; Other,2026-11-18
+102060301,CLINDAMICINA FOSFATO,clindamycin phosphate,23,17,True,Discontinuation of the manufacture of the drug; Other,2026-12-03
 102061601,METILPREDNISOLONA SUCCINATO SODICO,methylprednisolone sodium succinate,0,0,False,,
 102061901,IDARUBICINA,idarubicin,0,0,False,,
 102062401,SALINA BALANCEADA,balanced salt solution,0,0,False,,
 102062501,CEFTRIAXONA SODICA,ceftriaxone sodium,2,0,False,,2026-10-30
 102062701,CEFTRIAXONA SODICA,ceftriaxone sodium,2,0,False,,2026-10-30
 102062801,CEFOXITINA SODICA,cefoxitin sodium,0,0,False,,
-102063001,DOBUTAMINA,dobutamine,10,10,True,Other,2026-11-18
-102063201,VANCOMICINA,vancomycin,0,0,False,,
+102063001,DOBUTAMINA,dobutamine,10,10,True,Other,2026-12-03
+102063201,VANCOMICINA,vancomycin,2,0,False,,2026-12-03
 102063501,HIALURONIDASA,hyaluronidase,0,0,False,,
 102064001,ASPARAGINASA,asparaginase,0,0,False,,
 102064101,VACUNA ANTINEUMOCOCCICA,pneumococcal vaccine,0,0,False,,
@@ -365,7 +365,7 @@
 102066801,MORFINA CLORHIDRATO O SULFATO,morphine hydrochloride or sulfate,0,0,False,,
 102067601,DEFEROXAMINA MESILATO,deferoxamine mesylate,0,0,False,,
 102068101,EDETATO,edetate,0,0,False,,
-102069001,METRONIDAZOL,metronidazole,4,4,True,Discontinuation of the manufacture of the drug; Other,2026-11-18
+102069001,METRONIDAZOL,metronidazole,4,4,True,Discontinuation of the manufacture of the drug; Other,2026-12-03
 102069501,INDOMETACINA SODICA,indomethacin sodium,0,0,False,,
 102072101,CEFTAZIDIMA,ceftazidime,0,0,False,,
 102072301,INSULINA NPH,insulin nph,0,0,False,,
@@ -374,9 +374,9 @@
 102073001,PROPOFOL,propofol,0,0,False,,
 102073301,ACICLOVIR,acyclovir,0,0,False,,
 102073401,ERITROPOYETINA,erythropoietin,0,0,False,,
-102073501,IFOSFAMIDA,ifosfamide,8,8,True,Demand increase for the drug,2026-11-18
+102073501,IFOSFAMIDA,ifosfamide,8,8,True,Demand increase for the drug,2026-12-03
 102073601,MESNA,mesna,0,0,False,,
-102073701,MIDAZOLAM,midazolam,30,30,True,Delay in shipping of the drug; Demand increase for the drug; Other,2026-11-18
+102073701,MIDAZOLAM,midazolam,30,30,True,Delay in shipping of the drug; Demand increase for the drug; Other,2026-12-02
 102074001,LEUCOVORINA CALCICA,leucovorin calcium,0,0,False,,
 102074101,INTERFERON ALFA,interferon alfa,0,0,False,,
 102074201,FACTOR VIII ANTIHEMOFILICO HUMANO DE ORIGEN PLASMATICO CON O SIN FACTOR DE VON WILLEBRAND,antihemophilic factor (human),0,0,False,,
@@ -389,9 +389,9 @@
 102075401,SURFACTANTE PULMONAR: COLPOSFERIL PALMITATO O FOSFOLIPIDO,colfosceril palmitate,0,0,False,,
 102075501,NIMODIPINA,nimodipine,0,0,False,,
 102075601,OCTREOTIDE,octreotide,0,0,False,,
-102075701,SODIO CLORURO,sodium chloride,30,0,False,,2026-09-10
+102075701,SODIO CLORURO,sodium chloride,27,0,False,,2026-09-10
 102075901,FLUMAZENIL,flumazenil,0,0,False,,
-102076101,CARBOPLATINO,carboplatin,35,29,True,Delay in shipping of the drug; Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-11-19
+102076101,CARBOPLATINO,carboplatin,35,29,True,Delay in shipping of the drug; Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-12-01
 102076201,SUERO ANTIALACRAN,scorpion antivenom,0,0,False,,
 102076401,INMUNOGLOBULINA,immunoglobulin,0,0,False,,
 102076501,INMUNOGLOBULINA,immunoglobulin,0,0,False,,
@@ -404,24 +404,24 @@
 102077901,MEROPENEM,meropenem,0,0,False,,
 102078001,PIPERACILINA,piperacillin,1,0,False,,2026-01-20
 102078101,AMINOACIDOS CRISTALINOS AL,crystalline amino acids,0,0,False,,
-102078201,DEXTROSA HIPERTONICA,dextrose,87,59,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-11-18
+102078201,DEXTROSA HIPERTONICA,dextrose,87,59,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-12-03
 102078301,OLIGOELEMENTOS O ELEMENTOS TRAZAS PARA ADULTOS CON ZINC,trace elements,0,0,False,,
 102078401,POTASIO FOSFATO,potassium phosphate,0,0,False,,
-102078501,AGUA ESTERIL,sterile water,22,22,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-11-18
+102078501,AGUA ESTERIL,sterile water,22,22,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-12-03
 102078701,OMEPRAZOL,omeprazole,0,0,False,,
 102079001,HIERRO NO DEXTRAN,iron sucrose,1,0,False,,2026-05-21
 102079101,TIROFIBAN CLORHIDRATO,tirofiban hydrochloride,0,0,False,,
-102079201,DEXTROSA EN AGUA,dextrose,87,59,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-11-18
+102079201,DEXTROSA EN AGUA,dextrose,87,59,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-12-03
 102079301,AMIODARONA,amiodarone,0,0,False,,
 102079401,ADENOSINA,adenosine,0,0,False,,
 102079501,LEVOFLOXACINA,levofloxacin,0,0,False,,
-102079601,METOTREXATE,methotrexate,15,15,True,Demand increase for the drug; Other,2026-11-18
+102079601,METOTREXATE,methotrexate,15,15,True,Demand increase for the drug; Other,2026-12-01
 102079701,CITARABINA,cytarabine,0,0,False,,
 102079801,GEMCITABINA CLORHIDRATO,gemcitabine hydrochloride,0,0,False,,
 102079901,MITOXANTRONA,mitoxantrone,0,0,False,,
-102080001,ROCURONIO BROMURO,rocuronium bromide,26,26,True,Delay in shipping of the drug,2026-11-19
+102080001,ROCURONIO BROMURO,rocuronium bromide,26,26,True,Delay in shipping of the drug,2026-12-03
 102080101,CEFTAZIDIMA/AVIBACTAM,ceftazidime/avibactam,0,0,False,,
-102080201,DEXTROSA EN AGUA,dextrose,87,59,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-11-18
+102080201,DEXTROSA EN AGUA,dextrose,87,59,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-12-03
 102080301,BASILIXIMAB,basiliximab,0,0,False,,
 102080401,LEUPRORELINA,leuprolide,1,0,False,,2026-10-20
 102080801,RITUXIMAB,rituximab,0,0,False,,
@@ -452,7 +452,7 @@
 102091001,ALEMTUZUMAB,alemtuzumab,0,0,False,,
 102091201,BUSULFANO,busulfan,0,0,False,,
 102091301,CASPOFUNGINA,caspofungin,3,0,False,,2026-06-30
-102091401,CICLOSPORINA,cyclosporine,0,0,False,,
+102091401,CICLOSPORINA,cyclosporine,2,0,False,,2026-12-01
 102091501,CLADRIBINA,cladribine,0,0,False,,
 102091601,DAUNORUBICINA HIDROCLORURO,daunorubicin hydrochloride,0,0,False,,
 102091701,ETANERCEPT,etanercept,0,0,False,,
@@ -479,9 +479,9 @@
 102094201,DIPEPTIDO ALANINA-GLUTAMINA,alanyl-glutamine,0,0,False,,
 102094401,AMINOACIDOS AL,amino acids,0,0,False,,
 102094501,DORNASE ALFA,dornase alfa,0,0,False,,
-102094601,DEXTROSA EN AGUA AL,dextrose,87,59,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-11-18
-102094701,DEXTROSA EN AGUA AL,dextrose,87,59,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-11-18
-102094901,LIDOCAINA,lidocaine,87,87,True,Demand increase for the drug; Other,2026-11-19
+102094601,DEXTROSA EN AGUA AL,dextrose,87,59,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-12-03
+102094701,DEXTROSA EN AGUA AL,dextrose,87,59,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-12-03
+102094901,LIDOCAINA,lidocaine,87,87,True,Demand increase for the drug; Other,2026-12-03
 102095001,DESMOPRESINA ACETATO,desmopressin acetate,4,4,True,Delay in shipping of the drug; Requirements related to complying with good manufacturing practices,2026-11-17
 102095101,INSULINA ANALOGA LISPRO,insulin lispro,2,0,False,,2026-09-01
 102095201,SUERO ANTIOFIDICO ANTI-CORAL,coral snake antivenin,0,0,False,,
@@ -490,18 +490,18 @@
 102095601,HORMONA DE CRECIMIENTO,somatropin,1,0,False,,2026-11-13
 102095701,PALIVIZUMAB,palivizumab,0,0,False,,
 102096101,FACTOR IX,factor ix,0,0,False,,
-102096301,AZACITIDINA,azacitidine,9,9,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-11-19
+102096301,AZACITIDINA,azacitidine,9,9,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-12-01
 102096401,NATALIZUMAB,natalizumab,0,0,False,,
 102096501,ADALIMUMAB,adalimumab,5,0,False,,2026-01-13
 102097801,ALTEPLASA,alteplase,1,0,False,,2026-05-21
-102098401,LIDOCAINA CLORHIDRATO,lidocaine hydrochloride,87,87,True,Demand increase for the drug; Other,2026-11-19
+102098401,LIDOCAINA CLORHIDRATO,lidocaine hydrochloride,87,87,True,Demand increase for the drug; Other,2026-12-03
 102098501,MEPIVACAINA CLORHIDRATO,mepivacaine hydrochloride,0,0,False,,
-102098901,DEXMEDETOMIDINA CLORHIDRATO,dexmedetomidine hydrochloride,60,56,True,Delay in shipping of the drug; Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-11-20
+102098901,DEXMEDETOMIDINA CLORHIDRATO,dexmedetomidine hydrochloride,60,56,True,Delay in shipping of the drug; Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-12-03
 102099001,BENDAMUSTINA,bendamustine,2,0,False,,2026-11-13
 102099101,BENDAMUSTINA,bendamustine,2,0,False,,2026-11-13
 102099201,GOSERELINA,goserelin,0,0,False,,
 102099301,FACTOR VII A RECOMBINANTE HUMANO,eptacog alfa,0,0,False,,
-102099401,SODIO CLORURO AL,sodium chloride,30,0,False,,2026-09-10
+102099401,SODIO CLORURO AL,sodium chloride,27,0,False,,2026-09-10
 102099901,VORICONAZOL,voriconazole,0,0,False,,
 102100001,DEXKETOPROFENO,dexketoprofen,0,0,False,,
 102100101,PARACETAMOL,acetaminophen,0,0,False,,
@@ -525,7 +525,7 @@
 103002903,CLORANFENICOL,chloramphenicol,0,0,False,,
 103003201,HIDROCORTISONA,hydrocortisone,3,0,False,,2026-10-30
 103003401,POLIMIXINA B,polymyxin b,0,0,False,,
-103003901,RIFAMPICINA,rifampin,14,13,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-11-18
+103003901,RIFAMPICINA,rifampin,14,13,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-12-01
 103004201,SODIO BIFOSFATO,sodium biphosphate,0,0,False,,
 103005501,METACRESOLSULFONICO ACIDO CON FORMALDEHIDO,metacresolsulfonic acid and formaldehyde,0,0,False,,
 103005802,HOMATROPINA METILBROMURO,homatropine methylbromide,0,0,False,,
@@ -537,8 +537,8 @@
 103009901,GUAYACOLATO DE GLICERILO,guaifenesin,0,0,False,,
 103010301,ALUMINIO ACETATO ACIDO,aluminum acetate,0,0,False,,
 103012801,TRIMETROPIN,trimethoprim,0,0,False,,
-103013101,ATROPINA SULFATO,atropine sulfate,17,17,True,Discontinuation of the manufacture of the drug; Other; Requirements related to complying with good manufacturing practices,2026-11-18
-103013102,ATROPINA SULFATO,atropine sulfate,17,17,True,Discontinuation of the manufacture of the drug; Other; Requirements related to complying with good manufacturing practices,2026-11-18
+103013101,ATROPINA SULFATO,atropine sulfate,17,17,True,Discontinuation of the manufacture of the drug; Other; Requirements related to complying with good manufacturing practices,2026-12-01
+103013102,ATROPINA SULFATO,atropine sulfate,17,17,True,Discontinuation of the manufacture of the drug; Other; Requirements related to complying with good manufacturing practices,2026-12-01
 103015001,ANTIHISTAMINICO CON DESCONGESTIONANTE NASAL: ANTIHISTAMINICO: BROMFENIRAMINA,brompheniramine,0,0,False,,
 103015801,HIDROXICINA,hydroxyzine,0,0,False,,
 103016601,CLORFENIRAMINA MALEATO,chlorpheniramine maleate,0,0,False,,
@@ -559,7 +559,7 @@
 103035301,MULTIVITAMINAS GOTAS,multivitamins,0,0,False,,
 103035901,DIAZEPAM,diazepam,0,0,False,,
 103036001,DIFENHIDRAMINA,diphenhydramine,0,0,False,,
-103037001,METRONIDAZOL,metronidazole,4,4,True,Discontinuation of the manufacture of the drug; Other,2026-11-18
+103037001,METRONIDAZOL,metronidazole,4,4,True,Discontinuation of the manufacture of the drug; Other,2026-12-03
 103039201,PROXIMETACAINA,proparacaine,0,0,False,,
 103039801,COLESTIRAMINA RESINA,cholestyramine resin,0,0,False,,
 103040801,SEVOFLURANO,sevoflurane,0,0,False,,
@@ -586,7 +586,7 @@
 103054201,NITROFURANTOINA,nitrofurantoin,1,0,False,,2026-04-10
 103054701,IPRATROPIO BROMURO,ipratropium bromide,0,0,False,,
 103054801,DICLOFENACO,diclofenac,6,0,False,,2026-08-13
-103055001,CROMOGLICATO SODICO,cromolyn sodium,6,6,True,Other,2026-11-18
+103055001,CROMOGLICATO SODICO,cromolyn sodium,6,6,True,Other,2026-12-03
 103055201,AMOXICILINA BASE O TRIHIDRATADA,amoxicillin,0,0,False,,
 103056801,PREDNISONA O PREDNISOLONA,prednisone,0,0,False,,
 103056901,ALBENDAZOL,albendazole,0,0,False,,
@@ -605,7 +605,7 @@
 103059101,HIDRATO DE CLORAL,chloral hydrate,0,0,False,,
 103059201,TIAMINA,thiamine,0,0,False,,
 103059301,BRIMONIDINA TARTRATO,brimonidine tartrate,0,0,False,,
-103059401,CICLOSPORINA,cyclosporine,0,0,False,,
+103059401,CICLOSPORINA,cyclosporine,2,0,False,,2026-12-01
 103059601,FLUOXETINA HIDROCLORURO,fluoxetine hydrochloride,0,0,False,,
 103059701,IBUPROFENO,ibuprofen,0,0,False,,
 103060001,RANITIDINA CLORHIDRATO,ranitidine hydrochloride,0,0,False,,
@@ -613,10 +613,10 @@
 103060301,ABACAVIR SULFATO,abacavir sulfate,1,0,False,,2026-11-16
 103060401,LAMIVUDINA,lamivudine,3,0,False,,2026-11-16
 103060501,ZIDOVUDINA,zidovudine,0,0,False,,
-103060601,FENTANILO,fentanyl,20,20,True,Demand increase for the drug; Other,2026-11-18
+103060601,FENTANILO,fentanyl,20,20,True,Demand increase for the drug; Other,2026-11-30
 103060801,TIOTROPIO BROMURO,tiotropium bromide,0,0,False,,
 103060901,GLUCONATO DE CLORHEXIDINA AL,chlorhexidine gluconate,0,0,False,,
-103061001,SODIO CLORURO,sodium chloride,30,0,False,,2026-09-10
+103061001,SODIO CLORURO,sodium chloride,27,0,False,,2026-09-10
 103061101,CALCIPOTRIOL,calcipotriene,0,0,False,,
 103061201,RIVASTIGMINA,rivastigmine,1,0,False,,2026-09-18
 103061301,RIVASTIGMINA,rivastigmine,1,0,False,,2026-09-18
@@ -624,7 +624,7 @@
 103061701,MOMETASONA,mometasone,0,0,False,,
 103061801,TOBRAMICINA,tobramycin,1,0,False,,2026-07-17
 103061901,TOBRAMICINA,tobramycin,1,0,False,,2026-07-17
-103062001,DEXTROSA,dextrose,87,59,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-11-18
+103062001,DEXTROSA,dextrose,87,59,True,Demand increase for the drug; Discontinuation of the manufacture of the drug; Other,2026-12-03
 103062101,POLIETILENGLICOL,polyethylene glycol,1,0,False,,2026-08-13
 103064601,FLUCONAZOL,fluconazole,0,0,False,,
 104000101,ERITROMICINA,erythromycin,0,0,False,,
@@ -650,14 +650,14 @@
 104018501,SULFADIAZINA DE PLATA,silver sulfadiazine,0,0,False,,
 105000101,ETONOGESTREL,etonogestrel,0,0,False,,
 105001401,ESTROGENO CONJUGADOS NATURALES DE ORIGEN EQUINO,conjugated estrogens,0,0,False,,
-105001801,METRONIDAZOL,metronidazole,4,4,True,Discontinuation of the manufacture of the drug; Other,2026-11-18
-105002901,LIGNOCAINA,lidocaine,87,87,True,Demand increase for the drug; Other,2026-11-19
+105001801,METRONIDAZOL,metronidazole,4,4,True,Discontinuation of the manufacture of the drug; Other,2026-12-03
+105002901,LIGNOCAINA,lidocaine,87,87,True,Demand increase for the drug; Other,2026-12-03
 105004901,PARACETAMOL,acetaminophen,0,0,False,,
 105006201,METACRESOLSULFONICO ACIDO CON FORMALDEHIDO,metacresolsulfonic acid and formaldehyde,0,0,False,,
 105007201,DICLOFENACO SODICO,diclofenac sodium,6,0,False,,2026-08-13
 105007701,IMIDAZOLES: CLOTRIMAZOL,clotrimazole,0,0,False,,
 105007801,DINOPROSTONE,dinoprostone,0,0,False,,
 105008101,LEVONORGESTREL,levonorgestrel,0,0,False,,
-105008201,LIDOCAINA,lidocaine,87,87,True,Demand increase for the drug; Other,2026-11-19
+105008201,LIDOCAINA,lidocaine,87,87,True,Demand increase for the drug; Other,2026-12-03
 110012901,ALCOHOL PURO AL,alcohol,1,0,False,,2026-05-27
 110013001,MATERIA PRIMA ALCOHOL PURO CALIDAD USP MINIMO DE,alcohol,1,0,False,,2026-05-27

@@ -1,5 +1,5 @@
 {
-  "generado": "2026-11-24T03:07:54+00:00",
+  "generado": "2026-12-04T07:20:33+00:00",
   "cobertura": {
     "desde": "2021-01",
     "hasta": "2026-09",
@@ -15,7 +15,7 @@
     "medicamentos": 673,
     "renglones_por_mes_promedio": 546.7,
     "archivos_leidos": 78,
-    "fda_registros": 1581,
+    "fda_registros": 1599,
     "documentos": 21
   },
   "completitud": {
