@@ -2,10 +2,10 @@
   {
     "archivo": "drug_shortages.json",
     "url": "https://api.fda.gov/drug/shortages.json",
-    "registros": 1581,
-    "bytes": 2082697,
-    "sha256": "33c2a3a7aee86fc305743693cdd2b31706364a2794e13ba26504484cbf5abe12",
-    "descargado": "2026-11-22T18:40:45+00:00",
+    "registros": 1599,
+    "bytes": 2077599,
+    "sha256": "bd046391ca33be5f664bed64d84744caf624a171fe4b597a4af523551e1d0798",
+    "descargado": "2026-12-04T07:18:15+00:00",
     "licencia": "openFDA — dominio público (CC0)"
   }
 ]
